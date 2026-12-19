@@ -1,0 +1,8 @@
+version: 2
+# No dependency manifests in this repo yet. This tracks GitHub Actions so future workflows are watched from day one. Add ecosystems here when manifests appear.
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    labels: [dependencies]
